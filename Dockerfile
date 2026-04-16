@@ -10,7 +10,7 @@ COPY src ./src
 RUN yum install -y maven && mvn clean package -q
 
 # Stage 2: Runtime - uses smaller base image
-FROM amazoncorretto:17.0.8-alpine AS runtime
+FROM amazoncorretto:17.0.18-alpine AS runtime
 
 WORKDIR /app
 COPY --from=builder /app/target/*.jar /app/app.jar
