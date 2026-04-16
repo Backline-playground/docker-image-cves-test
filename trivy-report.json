@@ -1,0 +1,99 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-04-15T10:00:00.000000+03:00",
+  "ArtifactName": "amazoncorretto:17.0.8",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "ImageID": "sha256:abc123def456",
+    "RepoTags": ["amazoncorretto:17.0.8"],
+    "ImageConfig": {
+      "architecture": "amd64",
+      "created": "2023-08-01T00:00:00Z",
+      "os": "linux",
+      "rootfs": {
+        "type": "layers",
+        "diff_ids": null
+      },
+      "config": {}
+    }
+  },
+  "Results": [
+    {
+      "Target": "amazoncorretto:17.0.8 (amazon 2)",
+      "Class": "os-pkgs",
+      "Type": "amazon",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-4911",
+          "PkgID": "glibc-2.26-63.amzn2.0.1.x86_64",
+          "PkgName": "glibc",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/glibc@2.26-63.amzn2.0.1?arch=x86_64",
+            "UID": "f1b2c3d4e5f60001"
+          },
+          "InstalledVersion": "2.26-63.amzn2.0.1",
+          "FixedVersion": "2.26-64.amzn2.0.1",
+          "Status": "fixed",
+          "Layer": {},
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-4911",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com"
+          },
+          "Title": "glibc: buffer overflow in ld.so leading to privilege escalation",
+          "Description": "A buffer overflow was discovered in the GNU C Library's dynamic loader ld.so while processing the GLIBC_TUNABLES environment variable.",
+          "Severity": "HIGH",
+          "CweIDs": ["CWE-122"],
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "V3Score": 7.8
+            }
+          },
+          "References": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-4911"
+          ],
+          "PublishedDate": "2023-10-03T21:15:00Z",
+          "LastModifiedDate": "2024-01-11T19:15:00Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-44487",
+          "PkgID": "libcurl-7.88.1-1.amzn2.0.1.x86_64",
+          "PkgName": "libcurl",
+          "PkgIdentifier": {
+            "PURL": "pkg:rpm/amazon/libcurl@7.88.1-1.amzn2.0.1?arch=x86_64",
+            "UID": "f1b2c3d4e5f60002"
+          },
+          "InstalledVersion": "7.88.1-1.amzn2.0.1",
+          "FixedVersion": "7.88.1-2.amzn2.0.1",
+          "Status": "fixed",
+          "Layer": {},
+          "SeveritySource": "amazon",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2023-44487",
+          "DataSource": {
+            "ID": "amazon",
+            "Name": "Amazon Linux Security Center",
+            "URL": "https://alas.aws.amazon.com"
+          },
+          "Title": "HTTP/2 Rapid Reset Attack",
+          "Description": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly.",
+          "Severity": "HIGH",
+          "CweIDs": ["CWE-400"],
+          "CVSS": {
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 7.5
+            }
+          },
+          "References": [
+            "https://nvd.nist.gov/vuln/detail/CVE-2023-44487"
+          ],
+          "PublishedDate": "2023-10-10T14:15:00Z",
+          "LastModifiedDate": "2024-02-02T18:15:00Z"
+        }
+      ]
+    }
+  ]
+}
